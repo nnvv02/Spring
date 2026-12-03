@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Оформлення покупки</title>
+</head>
+<body>
+    <h1>Оформити покупку</h1>
+    <form action="shop" method="post">
+        <p>
+            <label for="customer">Ім'я покупця:</label>
+            <input id="customer" name="customer" type="text" maxlength="100" required>
+        </p>
+        <p>
+            <label for="productId">Товар:</label>
+            <select id="productId" name="productId" required>
+                <option value="1">Навушники</option>
+                <option value="2">Клавіатура</option>
+                <option value="3">Комп'ютерна миша</option>
+            </select>
+        </p>
+        <p>
+            <label for="quantity">Кількість:</label>
+            <input id="quantity" name="quantity" type="number" min="1" value="1" required>
+        </p>
+        <button type="submit">Купити</button>
+    </form>
+    <p><a href="shop">До каталогу</a> | <a href="index.html">На головну</a></p>
+</body>
+</html>
